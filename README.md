@@ -1,16 +1,23 @@
-## Hi there 👋
+I am a Front-End Developer currently working as a Full-Stack Developer using Node.js. I have experience in project management and communicating with clients.
 
-<!--
-**likithapatnaik08-arch/likithapatnaik08-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am graduating in 2029 and continuously developing advanced core skills towards software development and managing real-time applications.
 
-Here are some ideas to get you started:
+Technologies:
+Frontend: HTML, CSS, JavaScript, React.js, Tailwind CSS  
+Backend: Node.js, Express.js, Java, Spring Boot, Next.js  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Databases:
+MySQL, MongoDB, PostgreSQL  
+
+APIs:
+REST APIs, RESTful APIs  
+
+Tools:
+VS Code, Postman, GitHub Copilot  
+
+Version Control:
+Git, GitHub  
+
+Skills:
+Project Management, Client Communication## Hi there 👋
+
